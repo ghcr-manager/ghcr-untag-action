@@ -7,6 +7,17 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ## [Unreleased]
 
+## [v1.0.11] - 2026-12-11
+
+### Changed
+
+- Updated npm development toolchain dependencies and GitHub Actions used by the workflows.
+
+### Fixed
+
+- Updated the development dependencies `cross-spawn` to 7.1.2 and `minimatch` to 11.0.12 to address security
+  vulnerabilities.
+
 ## [v1.0.10] - 2026-11-23
 
 ### Added
